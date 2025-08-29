@@ -1,0 +1,26 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    font-family: sans-serif;
+}
+.loginPage{
+    background-color: #e4d5d5;
+    width: 100%;
+    height: 90%;
+    padding: 2rem;
+}
+.loginPage h2{
+color: #1a1a1a;
+text-align: center;
+}
+
+.loginPage form{
+    display: flex;
+    flex-direction: column;
+    /* padding: 30px; */
+}
+
+.loginPage input{
+    margin-bottom: 4px;
+    padding: 30px;
+}
